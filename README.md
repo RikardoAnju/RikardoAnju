@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/poster.svg?v=8" width="100%" alt="Rikardo Anju Sinaga, Full-Stack Developer. Membangun REST API dengan Go dan TypeScript, aplikasi web dengan Next.js dan React, serta aplikasi mobile dengan Flutter. Proyek: Tiketin, GuideMe, BidTech API, Portfolio." />
+<img src="assets/poster.svg?v=9" width="100%" alt="Rikardo Anju Sinaga, Full-Stack Developer. Membangun REST API dengan Go dan TypeScript, aplikasi web dengan Next.js dan React, serta aplikasi mobile dengan Flutter. Proyek: Tiketin, GuideMe, BidTech API, Portfolio." />
 
 <p><b>Buka proyek:</b> Tiketin <a href="https://github.com/RikardoAnju/Tiketin-Frontend-App">Web</a> / <a href="https://github.com/RikardoAnju/Tiketin-App-API">API</a> &nbsp;•&nbsp; GuideMe <a href="https://github.com/RikardoAnju/guideme-App">App</a> / <a href="https://github.com/RikardoAnju/guideMe-Api">API</a> &nbsp;•&nbsp; <a href="https://github.com/RikardoAnju/bidTech-API">BidTech API</a> &nbsp;•&nbsp; <a href="https://github.com/RikardoAnju/porto-rikardo">Portfolio</a></p>
 
