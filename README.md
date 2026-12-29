@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="#proyek-unggulan"><img src="assets/banner.svg" width="100%" alt="Rikardo Anju Sinaga, Full-Stack Developer" /></a>
+<a href="#proyek-unggulan"><img src="assets/banner.svg?v=5" width="100%" alt="Rikardo Anju Sinaga, Full-Stack Developer" /></a>
 
 </div>
 
@@ -8,7 +8,7 @@
 
 Saya membangun aplikasi web, mobile, dan backend: REST API dengan **Go** dan **TypeScript**, aplikasi web dengan **Next.js** dan **React**, serta aplikasi mobile dengan **Flutter**.
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=5" width="100%" alt="" />
 
 ## Teknologi
 
@@ -20,22 +20,22 @@ Saya membangun aplikasi web, mobile, dan backend: REST API dengan **Go** dan **T
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=5" width="100%" alt="" />
 
 ## Proyek Unggulan
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/RikardoAnju/Tiketin-Frontend-App"><img src="assets/tiketin.svg" width="100%" alt="Tiketin" /></a><br/><a href="https://github.com/RikardoAnju/Tiketin-Frontend-App">Web</a> · <a href="https://github.com/RikardoAnju/Tiketin-App-API">API</a></td>
-<td width="50%" align="center"><a href="https://github.com/RikardoAnju/guideme-App"><img src="assets/guideme.svg" width="100%" alt="GuideMe" /></a><br/><a href="https://github.com/RikardoAnju/guideme-App">App</a> · <a href="https://github.com/RikardoAnju/guideMe-Api">API</a></td>
+<td width="50%" align="center"><a href="https://github.com/RikardoAnju/Tiketin-Frontend-App"><img src="assets/tiketin.svg?v=5" width="100%" alt="Tiketin" /></a><br/><a href="https://github.com/RikardoAnju/Tiketin-Frontend-App">Web</a> · <a href="https://github.com/RikardoAnju/Tiketin-App-API">API</a></td>
+<td width="50%" align="center"><a href="https://github.com/RikardoAnju/guideme-App"><img src="assets/guideme.svg?v=5" width="100%" alt="GuideMe" /></a><br/><a href="https://github.com/RikardoAnju/guideme-App">App</a> · <a href="https://github.com/RikardoAnju/guideMe-Api">API</a></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/RikardoAnju/bidTech-API"><img src="assets/bidtech.svg" width="100%" alt="BidTech API" /></a><br/><a href="https://github.com/RikardoAnju/bidTech-API">Repository</a></td>
-<td width="50%" align="center"><a href="https://github.com/RikardoAnju/porto-rikardo"><img src="assets/portfolio.svg" width="100%" alt="Portfolio" /></a><br/><a href="https://github.com/RikardoAnju/porto-rikardo">Repository</a></td>
+<td width="50%" align="center"><a href="https://github.com/RikardoAnju/bidTech-API"><img src="assets/bidtech.svg?v=5" width="100%" alt="BidTech API" /></a><br/><a href="https://github.com/RikardoAnju/bidTech-API">Repository</a></td>
+<td width="50%" align="center"><a href="https://github.com/RikardoAnju/porto-rikardo"><img src="assets/portfolio.svg?v=5" width="100%" alt="Portfolio" /></a><br/><a href="https://github.com/RikardoAnju/porto-rikardo">Repository</a></td>
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=5" width="100%" alt="" />
 
 ## Aktivitas GitHub
 
