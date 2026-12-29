@@ -14,9 +14,9 @@ Saya membangun aplikasi web, mobile, dan backend: REST API dengan **Go** dan **T
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?theme=dark&perline=9&i=go,ts,nodejs,php,laravel,prisma,nextjs,react,tailwind" alt="Go, TypeScript, Node.js, PHP, Laravel, Prisma, Next.js, React, Tailwind CSS" />
+<img src="https://skillicons.dev/icons?theme=light&perline=9&i=go,ts,nodejs,php,laravel,prisma,nextjs,react,tailwind" alt="Go, TypeScript, Node.js, PHP, Laravel, Prisma, Next.js, React, Tailwind CSS" />
 
-<img src="https://skillicons.dev/icons?theme=dark&perline=9&i=vite,flutter,dart,postgres,mysql,mongodb,supabase,cloudflare,docker" alt="Vite, Flutter, Dart, PostgreSQL, MySQL, MongoDB, Supabase, Cloudflare, Docker" />
+<img src="https://skillicons.dev/icons?theme=light&perline=9&i=vite,flutter,dart,postgres,mysql,mongodb,supabase,cloudflare,docker" alt="Vite, Flutter, Dart, PostgreSQL, MySQL, MongoDB, Supabase, Cloudflare, Docker" />
 
 </div>
 
@@ -41,7 +41,7 @@ Saya membangun aplikasi web, mobile, dan backend: REST API dengan **Go** dan **T
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=RikardoAnju&background=0B1B33&border=1E3A66&border_radius=14&stroke=1E3A66&ring=3B82F6&fire=7CC4FF&currStreakNum=F4F8FF&sideNums=F4F8FF&currStreakLabel=7CC4FF&sideLabels=9DB4D6&dates=9DB4D6" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=RikardoAnju&background=F8FBFF&border=102A4C&border_radius=4&stroke=8FB4DC&ring=1D5F99&fire=2563C9&currStreakNum=102A4C&sideNums=102A4C&currStreakLabel=2563C9&sideLabels=102A4C&dates=4A6485" alt="GitHub contribution streak" />
 
 <img src="https://raw.githubusercontent.com/RikardoAnju/RikardoAnju/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 
