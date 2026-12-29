@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/terminal.svg?v=11" width="100%" alt="Terminal: Rikardo Anju Sinaga, Full-Stack Developer. Proyek: Tiketin, GuideMe, BidTech API, Portfolio. Stack: Go, TypeScript, Next.js, React, Flutter, PostgreSQL, dan lainnya." />
+<img src="assets/terminal.svg?v=12" width="100%" alt="Terminal: Rikardo Anju Sinaga, Full-Stack Developer. Proyek: Tiketin, GuideMe, BidTech API, Portfolio. Stack: Go, TypeScript, Next.js, React, Flutter, PostgreSQL, dan lainnya." />
 
 <p><a href="https://github.com/RikardoAnju/Tiketin-Frontend-App"><code>tiketin/web</code></a> <a href="https://github.com/RikardoAnju/Tiketin-App-API"><code>tiketin/api</code></a> <a href="https://github.com/RikardoAnju/guideme-App"><code>guideme/app</code></a> <a href="https://github.com/RikardoAnju/guideMe-Api"><code>guideme/api</code></a> <a href="https://github.com/RikardoAnju/bidTech-API"><code>bidtech-api</code></a> <a href="https://github.com/RikardoAnju/porto-rikardo"><code>portfolio</code></a></p>
 
