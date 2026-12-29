@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="#proyek-unggulan"><img src="assets/banner.svg?v=16" width="100%" alt="Rikardo Anju Sinaga, Full-Stack Developer" /></a>
+<a href="#proyek-unggulan"><img src="assets/banner.svg?v=17" width="100%" alt="Rikardo Anju Sinaga, Full-Stack Developer" /></a>
 
 </div>
 
