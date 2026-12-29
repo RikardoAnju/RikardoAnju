@@ -41,7 +41,7 @@ Saya membangun aplikasi web, mobile, dan backend: REST API dengan **Go** dan **T
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=RikardoAnju&background=FFFFFF&border=0F172A&border_radius=16&stroke=E2E8F0&ring=45A02E&fire=FFC928&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=45A02E&sideLabels=0F172A&dates=64748B" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=RikardoAnju&background=F5F9FF&border=102A4C&border_radius=4&stroke=8FB4DC&ring=1D5F99&fire=2563C9&currStreakNum=102A4C&sideNums=102A4C&currStreakLabel=2563C9&sideLabels=102A4C&dates=4A6485" alt="GitHub contribution streak" />
 
 <img src="https://raw.githubusercontent.com/RikardoAnju/RikardoAnju/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 
