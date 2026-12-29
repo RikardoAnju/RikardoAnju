@@ -37,8 +37,6 @@ Full-Stack Developer yang berfokus pada pengembangan **REST API**, **aplikasi we
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=RikardoAnju&background=F9FBFF&border=0F172A&border_radius=16&stroke=C4DEFC&ring=1D6FE0&fire=FFC928&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=1D6FE0&sideLabels=0F172A&dates=475569" alt="GitHub contribution streak" />
-
-<img src="https://raw.githubusercontent.com/RikardoAnju/RikardoAnju/output/snake.svg?v=16" width="100%" alt="Snake eating my contribution graph" />
+<img src="https://raw.githubusercontent.com/RikardoAnju/RikardoAnju/output/activity.svg" width="100%" alt="Grafik kontribusi GitHub per bulan selama 12 bulan terakhir" />
 
 </div>
