@@ -1,28 +1,28 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Rikardo Anju Sinaga, Full-Stack and Mobile Developer" />
+<img src="assets/banner.svg" width="100%" alt="Rikardo Anju Sinaga, Full-Stack Developer" />
 
 </div>
 
-## 👨‍💻 About
+## Tentang Saya
 
-I build web, mobile, and backend applications: REST APIs in **Go** and **TypeScript**, web apps with **Next.js** and **React**, and mobile apps with **Flutter**.
+Saya membangun aplikasi web, mobile, dan backend: REST API dengan **Go** dan **TypeScript**, aplikasi web dengan **Next.js** dan **React**, serta aplikasi mobile dengan **Flutter**.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 🛠️ Tech Stack
+## Teknologi
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,ts,nodejs,php,laravel,prisma,nextjs,react,tailwind&perline=9&theme=light" alt="Go, TypeScript, Node.js, PHP, Laravel, Prisma, Next.js, React, Tailwind CSS" />
+<img src="https://skillicons.dev/icons?theme=light&perline=9&i=go,ts,nodejs,php,laravel,prisma,nextjs,react,tailwind" alt="Go, TypeScript, Node.js, PHP, Laravel, Prisma, Next.js, React, Tailwind CSS" />
 
-<img src="https://skillicons.dev/icons?i=vite,flutter,dart,postgres,mysql,mongodb,supabase,cloudflare,docker&perline=9&theme=light" alt="Vite, Flutter, Dart, PostgreSQL, MySQL, MongoDB, Supabase, Cloudflare, Docker" />
+<img src="https://skillicons.dev/icons?theme=light&perline=9&i=vite,flutter,dart,postgres,mysql,mongodb,supabase,cloudflare,docker" alt="Vite, Flutter, Dart, PostgreSQL, MySQL, MongoDB, Supabase, Cloudflare, Docker" />
 
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 🚀 Featured Projects
+## Proyek Unggulan
 
 <table>
 <tr>
@@ -37,11 +37,11 @@ I build web, mobile, and backend applications: REST APIs in **Go** and **TypeScr
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 📈 GitHub Activity
+## Aktivitas GitHub
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=RikardoAnju&background=FFF6E3&border=4A2C1D&border_radius=16&stroke=4A2C1D&ring=E8913F&fire=E2603F&currStreakNum=4A2C1D&sideNums=4A2C1D&currStreakLabel=E2603F&sideLabels=4A2C1D&dates=8A6650" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=RikardoAnju&background=FFFFFF&border=0F172A&border_radius=16&stroke=E2E8F0&ring=45A02E&fire=FFC928&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=45A02E&sideLabels=0F172A&dates=64748B" alt="GitHub contribution streak" />
 
 <img src="https://raw.githubusercontent.com/RikardoAnju/RikardoAnju/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 
