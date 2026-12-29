@@ -15,7 +15,7 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: dist/snake.svg?palette=github-dark
+          outputs: dist/snake.svg?color_snake=%23e8913f&color_dots=%23fff0d4,%23ffd98a,%23ffb457,%23e8793f,%23b9502a
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

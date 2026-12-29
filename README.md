@@ -14,9 +14,9 @@ I build web, mobile, and backend applications: REST APIs in **Go** and **TypeScr
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,ts,nodejs,php,laravel,prisma,nextjs,react,tailwind&perline=9" alt="Go, TypeScript, Node.js, PHP, Laravel, Prisma, Next.js, React, Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=go,ts,nodejs,php,laravel,prisma,nextjs,react,tailwind&perline=9&theme=light" alt="Go, TypeScript, Node.js, PHP, Laravel, Prisma, Next.js, React, Tailwind CSS" />
 
-<img src="https://skillicons.dev/icons?i=vite,flutter,dart,postgres,mysql,mongodb,supabase,cloudflare,docker&perline=9" alt="Vite, Flutter, Dart, PostgreSQL, MySQL, MongoDB, Supabase, Cloudflare, Docker" />
+<img src="https://skillicons.dev/icons?i=vite,flutter,dart,postgres,mysql,mongodb,supabase,cloudflare,docker&perline=9&theme=light" alt="Vite, Flutter, Dart, PostgreSQL, MySQL, MongoDB, Supabase, Cloudflare, Docker" />
 
 </div>
 
@@ -41,7 +41,7 @@ I build web, mobile, and backend applications: REST APIs in **Go** and **TypeScr
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=RikardoAnju&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=RikardoAnju&background=FFF6E3&border=4A2C1D&border_radius=16&stroke=4A2C1D&ring=E8913F&fire=E2603F&currStreakNum=4A2C1D&sideNums=4A2C1D&currStreakLabel=E2603F&sideLabels=4A2C1D&dates=8A6650" alt="GitHub contribution streak" />
 
 <img src="https://raw.githubusercontent.com/RikardoAnju/RikardoAnju/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 
