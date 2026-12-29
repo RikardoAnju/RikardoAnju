@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Rikardo%20Anju%20Sinaga&fontColor=ffffff&fontSize=40&fontAlignY=35&desc=Full-Stack%20%26%20Mobile%20Developer&descAlignY=56&descSize=16" width="100%" alt="Rikardo Anju Sinaga, Full-Stack and Mobile Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Rikardo%20Anju%20Sinaga&fontColor=ffffff&fontSize=40&fontAlignY=35&desc=Full-Stack%20and%20Mobile%20Developer&descAlignY=56&descSize=16" width="100%" alt="Rikardo Anju Sinaga, Full-Stack and Mobile Developer" />
 
 </div>
 
