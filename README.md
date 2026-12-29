@@ -4,25 +4,21 @@
 
 </div>
 
-## Tentang Saya
+<img src="assets/h-tentang.svg?v=6" width="260" alt="Tentang Saya" />
 
 Saya membangun aplikasi web, mobile, dan backend: REST API dengan **Go** dan **TypeScript**, aplikasi web dengan **Next.js** dan **React**, serta aplikasi mobile dengan **Flutter**.
 
 <img src="assets/divider.svg?v=5" width="100%" alt="" />
 
-## Teknologi
+<img src="assets/h-teknologi.svg?v=6" width="219" alt="Teknologi" />
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?theme=light&perline=9&i=go,ts,nodejs,php,laravel,prisma,nextjs,react,tailwind" alt="Go, TypeScript, Node.js, PHP, Laravel, Prisma, Next.js, React, Tailwind CSS" />
-
-<img src="https://skillicons.dev/icons?theme=light&perline=9&i=vite,flutter,dart,postgres,mysql,mongodb,supabase,cloudflare,docker" alt="Vite, Flutter, Dart, PostgreSQL, MySQL, MongoDB, Supabase, Cloudflare, Docker" />
-
-</div>
+<img src="assets/stack.svg?v=6" width="100%" alt="Backend: Go, TypeScript, Node.js, PHP, Laravel, Prisma. Web dan mobile: Next.js, React, Tailwind CSS, Vite, Flutter, Dart. Data dan platform: PostgreSQL, MySQL, MongoDB, Supabase, Cloudflare, Docker." />
 
 <img src="assets/divider.svg?v=5" width="100%" alt="" />
 
-## Proyek Unggulan
+<a name="proyek-unggulan"></a>
+
+<img src="assets/h-proyek.svg?v=6" width="300" alt="Proyek Unggulan" />
 
 <table>
 <tr>
@@ -37,7 +33,7 @@ Saya membangun aplikasi web, mobile, dan backend: REST API dengan **Go** dan **T
 
 <img src="assets/divider.svg?v=5" width="100%" alt="" />
 
-## Aktivitas GitHub
+<img src="assets/h-aktivitas.svg?v=6" width="314" alt="Aktivitas GitHub" />
 
 <div align="center">
 
